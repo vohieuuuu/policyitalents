@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iTalents | Điều khoản & Chính sách</title>
+  <meta name="description" content="Điều khoản sử dụng và Chính sách bảo mật của iTalents">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #0b1223;
+      --muted: #94a3b8;
+      --text: #e2e8f0;
+      --accent: #22d3ee;
+      --accent-2: #60a5fa;
+      --border: #1e293b;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+    }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #0b1223 0%, #0f172a 100%);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+      background: rgba(11, 18, 35, 0.6);
+      border-bottom: 1px solid var(--border);
+      z-index: 50;
+    }
+    .header-inner { max-width: 980px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; gap: 10px; align-items: center; font-weight: 700; letter-spacing: 0.2px; }
+    .brand .logo {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: radial-gradient(60% 60% at 50% 40%, var(--accent) 0%, rgba(34,211,238,0.35) 45%, rgba(34,211,238,0.08) 100%);
+      box-shadow: 0 0 24px rgba(34,211,238,0.35), inset 0 0 16px rgba(34,211,238,0.35);
+    }
+    .brand span { font-size: 18px; }
+    .last-updated { color: var(--muted); font-size: 13px; }
+    main { margin-top: 24px; }
+    .card {
+      background: linear-gradient(180deg, rgba(34,211,238,0.06) 0%, rgba(96,165,250,0.06) 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    h1 { font-size: 28px; margin: 12px 0 6px; letter-spacing: 0.2px; }
+    h2 { font-size: 20px; margin: 26px 0 8px; }
+    h3 { font-size: 16px; margin: 18px 0 6px; }
+    p { margin: 0 0 12px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .muted { color: var(--muted); }
+    .toc { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 14px 0 6px; }
+    .toc a { display: inline-flex; gap: 8px; align-items: center; border: 1px dashed var(--border); padding: 10px 12px; border-radius: 10px; background: rgba(2,6,23,0.25); }
+    .kpi { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; }
+    .tag { font-size: 12px; color: var(--muted); border: 1px solid var(--border); padding: 4px 8px; border-radius: 999px; background: rgba(2,6,23,0.35); }
+    .callout { border-left: 3px solid var(--accent); background: rgba(34,211,238,0.08); padding: 12px 14px; border-radius: 8px; }
+    .legal-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .section { border: 1px solid var(--border); border-radius: 14px; padding: 18px; background: rgba(2,6,23,0.35); }
+    ul { margin: 8px 0 12px 18px; }
+    li { margin-bottom: 6px; }
+    code { background: rgba(148, 163, 184, 0.15); padding: 2px 6px; border-radius: 6px; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
+    .contact { display: grid; gap: 6px; }
+    @media (min-width: 900px) {
+      .legal-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <span>iTalents</span>
+      </div>
+      <div class="last-updated">Cập nhật lần cuối: <span id="lastUpdated">—</span></div>
+    </div>
+  </header>
+
+  <div class="container">
+    <main class="card">
+      <h1>Điều khoản & Chính sách iTalents</h1>
+      <p class="muted">Chào mừng bạn đến với nền tảng iTalents. Khi truy cập hoặc sử dụng dịch vụ, bạn đồng ý tuân thủ Điều khoản sử dụng và Chính sách bảo mật dưới đây.</p>
+
+      <div class="kpi">
+        <span class="tag">Minh bạch dữ liệu</span>
+        <span class="tag">Bảo mật theo tiêu chuẩn</span>
+        <span class="tag">Quyền riêng tư người dùng</span>
+      </div>
+
+      <h2>Mục lục</h2>
+      <nav class="toc">
+        <a href="#gioi-thieu">1. Giới thiệu</a>
+        <a href="#dieu-khoan-su-dung">2. Điều khoản sử dụng</a>
+        <a href="#tai-khoan-va-bao-mat">3. Tài khoản & bảo mật</a>
+        <a href="#quyen-va-nghia-vu">4. Quyền và nghĩa vụ</a>
+        <a href="#chinh-sach-bao-mat">5. Chính sách bảo mật</a>
+        <a href="#cookie">6. Cookie & công nghệ tương tự</a>
+        <a href="#chia-se-du-lieu">7. Chia sẻ dữ liệu</a>
+        <a href="#luu-tru">8. Lưu trữ & thời hạn</a>
+        <a href="#quyen-chu-the-du-lieu">9. Quyền của chủ thể dữ liệu</a>
+        <a href="#tre-em">10. Trẻ em</a>
+        <a href="#trach-nhiem">11. Trách nhiệm & miễn trừ</a>
+        <a href="#cap-nhat">12. Cập nhật & hiệu lực</a>
+        <a href="#lien-he">13. Thông tin liên hệ</a>
+      </nav>
+
+      <section id="gioi-thieu" class="section">
+        <h2>1. Giới thiệu</h2>
+        <p>iTalents là nền tảng kết nối nhân tài và doanh nghiệp, cung cấp các dịch vụ tuyển dụng, quản lý hồ sơ và các giải pháp nhân sự liên quan.</p>
+        <div class="callout">
+          <strong>Lưu ý:</strong> Một số thông tin nhận diện doanh nghiệp dưới đây là chỗ trống cần điền. Vui lòng cập nhật trước khi xuất bản.
+        </div>
+        <ul>
+          <li>Đơn vị quản lý: <em>CTCP iTalents Việt Nam</em> (điền chính xác pháp nhân)</li>
+          <li>Địa chỉ đăng ký: <em>[Điền địa chỉ pháp lý]</em></li>
+          <li>Mã số thuế/ĐKKD: <em>[Điền MST/ĐKKD]</em></li>
+          <li>Email hỗ trợ: <a href="mailto:policy@italents.vn">policy@italents.vn</a> (cập nhật nếu khác)</li>
+        </ul>
+      </section>
+
+      <section id="dieu-khoan-su-dung" class="section">
+        <h2>2. Điều khoản sử dụng</h2>
+        <ul>
+          <li>Khi sử dụng dịch vụ, bạn xác nhận đã đọc, hiểu và đồng ý với Điều khoản này.</li>
+          <li>Không được đăng tải nội dung vi phạm pháp luật, xâm phạm quyền, thông tin sai lệch, quảng cáo trái phép, mã độc.</li>
+          <li>Không can thiệp hệ thống, cố gắng truy cập trái phép, thu thập dữ liệu trái phép.</li>
+          <li>iTalents có quyền tạm ngưng hoặc chấm dứt cung cấp dịch vụ trong trường hợp vi phạm hoặc theo yêu cầu pháp luật.</li>
+          <li>Trừ khi có thỏa thuận khác, dịch vụ được cung cấp "như hiện có" mà không bảo đảm ngụ ý nào vượt quá phạm vi pháp luật bắt buộc.</li>
+        </ul>
+      </section>
+
+      <section id="tai-khoan-va-bao-mat" class="section">
+        <h2>3. Tài khoản & bảo mật</h2>
+        <ul>
+          <li>Bạn chịu trách nhiệm về tính chính xác của thông tin đăng ký và bảo mật thông tin đăng nhập.</li>
+          <li>Hãy thông báo ngay cho iTalents khi phát hiện truy cập trái phép hoặc rủi ro bảo mật.</li>
+          <li>iTalents có thể yêu cầu xác minh danh tính trong một số trường hợp.</li>
+        </ul>
+      </section>
+
+      <section id="quyen-va-nghia-vu" class="section">
+        <h2>4. Quyền và nghĩa vụ</h2>
+        <h3>Bên sử dụng dịch vụ</h3>
+        <ul>
+          <li>Được truy cập, sử dụng dịch vụ theo phạm vi đã đăng ký/được cấp quyền.</li>
+          <li>Được hỗ trợ kỹ thuật trong thời gian hoạt động.</li>
+          <li>Có trách nhiệm tuân thủ Điều khoản, chính sách, pháp luật hiện hành.</li>
+        </ul>
+        <h3>iTalents</h3>
+        <ul>
+          <li>Vận hành, nâng cấp, bảo trì dịch vụ an toàn, liên tục ở mức hợp lý.</li>
+          <li>Từ chối hoặc gỡ bỏ nội dung vi phạm, phản hồi yêu cầu cơ quan có thẩm quyền.</li>
+          <li>Thông báo thay đổi quan trọng liên quan đến Điều khoản, Chính sách.</li>
+        </ul>
+      </section>
+
+      <section id="chinh-sach-bao-mat" class="section">
+        <h2>5. Chính sách bảo mật</h2>
+        <h3>5.1. Phạm vi thu thập</h3>
+        <ul>
+          <li>Thông tin tài khoản: họ tên, email, số điện thoại, mật khẩu (băm/ẩn), v.v.</li>
+          <li>Hồ sơ nghề nghiệp: CV, học vấn, kinh nghiệm, kỹ năng, chứng chỉ, thư giới thiệu.</li>
+          <li>Dữ liệu sử dụng: nhật ký truy cập, địa chỉ IP, thiết bị, trình duyệt, cookie, sự kiện tương tác.</li>
+          <li>Thông tin nhà tuyển dụng: tên pháp nhân, MST, người liên hệ, vị trí tuyển dụng, quy trình tuyển.</li>
+        </ul>
+        <h3>5.2. Mục đích xử lý</h3>
+        <ul>
+          <li>Cung cấp, duy trì, cải thiện dịch vụ; gợi ý việc làm và ứng viên phù hợp.</li>
+          <li>Truyền thông, chăm sóc khách hàng, gửi thông báo quan trọng.</li>
+          <li>Đảm bảo an ninh, phát hiện phòng chống gian lận; tuân thủ pháp luật.</li>
+          <li>Thống kê ẩn danh, nghiên cứu nội bộ, tối ưu hiệu năng.</li>
+        </ul>
+        <h3>5.3. Cơ sở pháp lý</h3>
+        <ul>
+          <li>Sự đồng ý của bạn khi cần thiết.</li>
+          <li>Thực hiện hợp đồng dịch vụ giữa bạn và iTalents.</li>
+          <li>Tuân thủ nghĩa vụ pháp lý; lợi ích hợp pháp của iTalents không xâm phạm quyền của bạn.</li>
+        </ul>
+        <h3>5.4. Bảo mật & an toàn</h3>
+        <ul>
+          <li>Mã hóa truyền tải TLS, lưu trữ mật khẩu bằng thuật toán băm an toàn.</li>
+          <li>Kiểm soát truy cập nội bộ theo nguyên tắc tối thiểu; ghi nhận nhật ký truy cập.</li>
+          <li>Đánh giá bảo mật định kỳ; quy trình ứng phó sự cố.</li>
+        </ul>
+      </section>
+
+      <section id="cookie" class="section">
+        <h2>6. Cookie & công nghệ tương tự</h2>
+        <ul>
+          <li>Cookie cần thiết: duy trì phiên đăng nhập, ưu tiên giao diện.</li>
+          <li>Cookie phân tích: đo lường hiệu suất, hành vi duyệt (có thể tắt trong cài đặt).</li>
+          <li>Cookie tiếp thị: chỉ sử dụng khi có sự đồng ý rõ ràng (nếu áp dụng).</li>
+        </ul>
+      </section>
+
+      <section id="chia-se-du-lieu" class="section">
+        <h2>7. Chia sẻ dữ liệu</h2>
+        <ul>
+          <li>Đối tác xử lý: nhà cung cấp hạ tầng, phân tích, thanh toán theo hợp đồng bảo mật.</li>
+          <li>Nhà tuyển dụng/ứng viên: chia sẻ theo hành động và cài đặt riêng tư của bạn.</li>
+          <li>Cơ quan có thẩm quyền: theo yêu cầu hợp lệ của pháp luật.</li>
+          <li>Chuyển quốc tế: nếu có, đảm bảo cơ chế bảo vệ thích hợp theo luật hiện hành.</li>
+        </ul>
+      </section>
+
+      <section id="luu-tru" class="section">
+        <h2>8. Lưu trữ & thời hạn</h2>
+        <ul>
+          <li>Giữ dữ liệu trong thời gian cần thiết cho mục đích xử lý hoặc theo yêu cầu pháp luật.</li>
+          <li>Bạn có thể yêu cầu xóa khi không còn cần thiết, trừ trường hợp pháp luật yêu cầu lưu giữ.</li>
+        </ul>
+      </section>
+
+      <section id="quyen-chu-the-du-lieu" class="section">
+        <h2>9. Quyền của chủ thể dữ liệu</h2>
+        <ul>
+          <li>Quyền truy cập, đính chính, xóa, hạn chế xử lý, phản đối, rút lại đồng ý.</li>
+          <li>Quyền nhận bản sao dữ liệu ở định dạng có cấu trúc (nếu áp dụng).</li>
+          <li>Gửi yêu cầu qua email: <a href="mailto:privacy@italents.vn">privacy@italents.vn</a>. Thời hạn phản hồi theo luật.</li>
+        </ul>
+      </section>
+
+      <section id="tre-em" class="section">
+        <h2>10. Trẻ em</h2>
+        <p>Dịch vụ không hướng đến người dùng dưới độ tuổi tối thiểu theo luật sở tại. Chúng tôi xóa/bạn có thể yêu cầu xóa dữ liệu trẻ em khi phát hiện.</p>
+      </section>
+
+      <section id="trach-nhiem" class="section">
+        <h2>11. Trách nhiệm & miễn trừ</h2>
+        <ul>
+          <li>iTalents không chịu trách nhiệm cho thiệt hại gián tiếp, ngẫu nhiên, đặc biệt trừ khi pháp luật bắt buộc khác đi.</li>
+          <li>Trách nhiệm tổng cộng (nếu có) giới hạn ở mức phí bạn đã trả trong 12 tháng gần nhất.</li>
+          <li>Các liên kết bên thứ ba do bên đó quản lý; bạn nên xem chính sách của họ.</li>
+        </ul>
+      </section>
+
+      <section id="cap-nhat" class="section">
+        <h2>12. Cập nhật & hiệu lực</h2>
+        <ul>
+          <li>Chính sách/Điều khoản có thể được cập nhật để phản ánh thay đổi dịch vụ hoặc pháp luật.</li>
+          <li>Thời điểm hiệu lực sẽ được ghi rõ; tiếp tục sử dụng đồng nghĩa đồng ý với phiên bản cập nhật.</li>
+        </ul>
+      </section>
+
+      <section id="lien-he" class="section">
+        <h2>13. Thông tin liên hệ</h2>
+        <div class="contact">
+          <div><strong>Pháp nhân:</strong> <em>CTCP iTalents Việt Nam</em> (cập nhật nếu khác)</div>
+          <div><strong>Địa chỉ:</strong> <em>[Điền địa chỉ pháp lý]</em></div>
+          <div><strong>Email hỗ trợ chung:</strong> <a href="mailto:support@italents.vn">support@italents.vn</a></div>
+          <div><strong>Email riêng tư dữ liệu:</strong> <a href="mailto:privacy@italents.vn">privacy@italents.vn</a></div>
+          <div><strong>Hotline:</strong> <em>[Điền số điện thoại]</em></div>
+        </div>
+      </section>
+
+      <footer>
+        © <span id="year">2025</span> iTalents. Mọi quyền được bảo lưu.
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    (function() {
+      var d = new Date();
+      var y = d.getFullYear();
+      var iso = d.toISOString().slice(0,10);
+      var yearEl = document.getElementById('year');
+      var updatedEl = document.getElementById('lastUpdated');
+      if (yearEl) yearEl.textContent = y;
+      if (updatedEl) updatedEl.textContent = iso;
+    })();
+  </script>
+</body>
+</html>
+
+
